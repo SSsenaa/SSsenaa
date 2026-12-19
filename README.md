@@ -56,8 +56,14 @@
   <img src="https://img.shields.io/badge/Git-0d1030?style=for-the-badge&logo=git&logoColor=ff8a58" alt="Git">
 </p>
 
+<p align="center"><img src="./assets/mission.svg" width="100%" alt="Mission log"></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SSsenaa/SSsenaa/output/rocket.svg" width="100%" alt="A rocket flying from Earth to Mars, collecting my GitHub contributions from the last year">
+</p>
+
 <details>
-  <summary align="center">🔭 <b>Mission log</b> (GitHub stats)</summary>
+  <summary align="center">🔭 <b>More stats</b></summary>
   <br>
   <p align="center">
     <img src="https://github-readme-stats.vercel.app/api?username=SSsenaa&show_icons=true&hide_rank=true&card_width=380&hide=issues,contribs&bg_color=0d0a1f&title_color=ffb02e&icon_color=ff7a14&text_color=b9c2e8&border_color=39437a" width="400" alt="GitHub stats">
