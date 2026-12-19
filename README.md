@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="./solar-system.svg" width="100%" alt="0 ve 1 rakamlarıyla çizilmiş, hareketli Güneş Sistemi">
+</p>
+
+<p align="center">
+  <sub>🪐 Gezegenlerdeki 0 ve 1'ler rastgele değil: her biri kendi adını ikili kodda (UTF-8) tekrar ediyor.</sub>
+</p>
+
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/SHjOSDkKZ18qOHA5B5/giphy.gif" width="80"/>
 
