@@ -1,66 +1,72 @@
 <p align="center">
-  <img src="./solar-system.svg" width="100%" alt="0 ve 1 rakamlarıyla çizilmiş, hareketli Güneş Sistemi">
+  <img src="./solar-system.svg" width="100%" alt="Animated solar system drawn entirely with 0s and 1s">
 </p>
 
 <p align="center">
-  <sub>🪐 Gezegenlerdeki 0 ve 1'ler rastgele değil: her biri kendi adını ikili kodda (UTF-8) tekrar ediyor.</sub>
+  <sub>🪐 The 0s and 1s are not random: every planet is written with its own Turkish name in binary (UTF-8).</sub>
 </p>
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/SHjOSDkKZ18qOHA5B5/giphy.gif" width="80"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sena-yakıcılar-b1b122286/"><img src="https://img.shields.io/badge/LinkedIn-0d1030?style=for-the-badge&logoColor=58b0ff" alt="LinkedIn"></a>
+  <a href="mailto:yakicilars@gmail.com"><img src="https://img.shields.io/badge/Email-0d1030?style=for-the-badge&logo=gmail&logoColor=ff8a58" alt="Email"></a>
+  <a href="https://app.daily.dev/senayak"><img src="https://img.shields.io/badge/daily.dev-0d1030?style=for-the-badge&logo=dailydotdev&logoColor=ffffff" alt="daily.dev"></a>
+</p>
 
-  <div id="badges" style="display: flex; justify-content: center; gap: 0px; margin-top: 10px;">
-    <a href="https://www.linkedin.com/in/sena-yakıcılar-b1b122286/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" width="100"/>
-    </a>
-    <a href="mailto:yakicilars@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" width="70"/>
-    </a>
-  </div>
-</div>
+<p align="center"><img src="./assets/about.svg" width="100%" alt="About me"></p>
 
----
+<p align="center">
+  <b>Hi, I'm Sena 👋</b><br>
+  I'm a university student focusing on programming and software development.<br>
+  I love writing code and learning new technologies, from web apps and games to a first quantum circuit.<br>
+  In my free time, I enjoy reading tech articles and improving my coding skills.
+</p>
 
-<div style="display: flex; justify-content: center; align-items: center; margin-top: 20px;">
-  <!-- Daily.dev card -->
-  <a href="https://app.daily.dev/senayak"><img src="https://api.daily.dev/devcards/v2/SmntXZU7iqI1IXE7p6N2y.png?type=default&r=g0n" width="356" alt="Sena Yakıcılar's Dev Card"/></a>
+<p align="center"><img src="./assets/projects.svg" width="100%" alt="Projects"></p>
 
-<!-- About Me Section -->
-<div>
-  <h2>About Me</h2>
-  <ul>
-    <li>🎓 I am currently studying at university, focusing on programming and software development.</li>
-    <li>📌 I am interested in Python programming, C, and C#.</li>
-    <li>⚡ In my free time, I enjoy reading tech articles and improving my coding skills.</li>
-    <li>💻 I love writing code and learning new technologies.</li>
-    <li>📧 How to reach me: <a href="mailto:yakicilars@gmail.com" style="color:blue;">yakicilars@gmail.com</a></li>
-   </ul>
-</div>
+<p align="center">
+  <a href="https://github.com/SSsenaa/DevirLab"><img src="./assets/devirlab.svg" width="400" alt="DevirLab: knowledge-sharing platform for university projects. Java, Spring Boot, Thymeleaf"></a>
+  <a href="https://github.com/SSsenaa/CampOS"><img src="./assets/campos.svg" width="400" alt="CampOS: one digital home for university student communities and events. Next.js, TypeScript, Firebase"></a>
+  <a href="https://github.com/SSsenaa/3d-yilbasi-agaci-karti"><img src="./assets/tree.svg" width="400" alt="3D New Year Tree Card: spin the tree, tap an ornament, photos play on a retro TV. JavaScript"></a>
+  <a href="https://github.com/SSsenaa/CARD-GAME"><img src="./assets/cardgame.svg" width="400" alt="Card Game: match cards by rank and clear all 13 piles. React"></a>
+  <a href="https://github.com/SSsenaa/MusicApp"><img src="./assets/musicapp.svg" width="400" alt="MusicApp: album and singer catalogue with a .NET API and a React front end. C#, ASP.NET Core"></a>
+  <a href="https://github.com/SSsenaa/grovers-algorithm-qsharp"><img src="./assets/grover.svg" width="400" alt="Grover's Algorithm: two-qubit quantum search. Q#"></a>
+</p>
 
----
+<p align="center">
+  <sub>🚀 CampOS is live at <a href="https://compos-rouge.vercel.app">compos-rouge.vercel.app</a></sub>
+</p>
 
-<!-- Languages and Tools Section -->
-<div>
-  <h2 align="center">Languages & Frameworks & Tools</h2>
-  <div align="center" style="display: flex; justify-content: center; gap: 15px; margin-top: 10px;">
-    <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="50" height="50"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="50" height="50"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="50" height="50"/>&nbsp;
-  </div>
-</div>
+<p align="center"><img src="./assets/tech.svg" width="100%" alt="Tech stack"></p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-0d1030?style=for-the-badge&logo=openjdk&logoColor=ffb02e" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-0d1030?style=for-the-badge&logo=javascript&logoColor=ffdd6b" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-0d1030?style=for-the-badge&logo=typescript&logoColor=58b0ff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-0d1030?style=for-the-badge&logo=python&logoColor=7be88f" alt="Python">
+  <img src="https://img.shields.io/badge/C-0d1030?style=for-the-badge&logo=c&logoColor=9ff0f2" alt="C">
+  <img src="https://img.shields.io/badge/C%23-0d1030?style=for-the-badge&logo=dotnet&logoColor=c79bff" alt="C#">
+  <img src="https://img.shields.io/badge/Q%23-0d1030?style=for-the-badge" alt="Q#">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Boot-0d1030?style=for-the-badge&logo=springboot&logoColor=7be88f" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/React-0d1030?style=for-the-badge&logo=react&logoColor=5fe3d0" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-0d1030?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js">
+  <img src="https://img.shields.io/badge/Firebase-0d1030?style=for-the-badge&logo=firebase&logoColor=ffb02e" alt="Firebase">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0d1030?style=for-the-badge&logo=tailwindcss&logoColor=58b0ff" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Git-0d1030?style=for-the-badge&logo=git&logoColor=ff8a58" alt="Git">
+</p>
 
-<details align="center">
-  <summary> Click to learn more 👈🏻</summary>
-  
-  ### 🔥 My Stats 🔥
-  <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=SSsenaa&show_icons=true&locale=en&theme=radical" alt="SSsenaa" /></p>
-
-  <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=SSsenaa&theme=dark&background=000000" alt="SSsenaa" /></p>
-
-  <p align="center"> <img src="https://komarev.com/ghpvc/?username=SSsenaa&label=Profile%20views&color=0e75b6&style=flat" alt="SSsenaa" /> </p>
-  
-  ![github-contribution-grid-snake](github-contribution-grid-snake-dark.svg)
-  </p>
+<details>
+  <summary align="center">🔭 <b>Mission log</b> (GitHub stats)</summary>
+  <br>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=SSsenaa&show_icons=true&hide_rank=true&card_width=380&hide=issues,contribs&bg_color=0d0a1f&title_color=ffb02e&icon_color=ff7a14&text_color=b9c2e8&border_color=39437a" width="400" alt="GitHub stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=SSsenaa&background=0D0A1F&border=39437A&ring=FF7A14&fire=FF7A14&currStreakNum=FFFFFF&sideNums=FFB02E&currStreakLabel=FFB02E&sideLabels=B9C2E8&dates=7F8AC0&stroke=39437A" width="400" alt="GitHub streak">
+  </p>
+  <p align="center">
+    <a href="https://app.daily.dev/senayak"><img src="https://api.daily.dev/devcards/v2/SmntXZU7iqI1IXE7p6N2y.png?type=default&r=g0n" width="240" alt="Sena Yakıcılar's Dev Card"></a>
+  </p>
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=SSsenaa&label=Profile%20views&color=ff7a14&style=flat" alt="Profile views">
+  </p>
 </details>
