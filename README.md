@@ -24,6 +24,13 @@
 <p align="center"><img src="./assets/projects.svg" width="100%" alt="Projects"></p>
 
 <p align="center">
+  <a href="https://github.com/SSsenaa/ulker"><img src="./assets/ulker.svg" width="804" alt="Ülker: finding the Pleiades star cluster in new Gaia DR4 data, and measuring its distance. Python, NumPy, JavaScript"></a>
+</p>
+<p align="center">
+  <sub>🔭 The digits stand where the real stars of the cluster are. <a href="https://sssenaa.github.io/ulker/">Try to find the cluster yourself</a>.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/SSsenaa/DevirLab"><img src="./assets/devirlab.svg" width="400" alt="DevirLab: knowledge-sharing platform for university projects. Java, Spring Boot, Thymeleaf"></a>
   <a href="https://github.com/SSsenaa/CampOS"><img src="./assets/campos.svg" width="400" alt="CampOS: one digital home for university student communities and events. Next.js, TypeScript, Firebase"></a>
   <a href="https://github.com/SSsenaa/3d-yilbasi-agaci-karti"><img src="./assets/tree.svg" width="400" alt="3D New Year Tree Card: spin the tree, tap an ornament, photos play on a retro TV. JavaScript"></a>
@@ -46,6 +53,7 @@
   <img src="https://img.shields.io/badge/C-0d1030?style=for-the-badge&logo=c&logoColor=9ff0f2" alt="C">
   <img src="https://img.shields.io/badge/C%23-0d1030?style=for-the-badge&logo=dotnet&logoColor=c79bff" alt="C#">
   <img src="https://img.shields.io/badge/Q%23-0d1030?style=for-the-badge" alt="Q#">
+  <img src="https://img.shields.io/badge/NumPy-0d1030?style=for-the-badge&logo=numpy&logoColor=58b0ff" alt="NumPy">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Spring%20Boot-0d1030?style=for-the-badge&logo=springboot&logoColor=7be88f" alt="Spring Boot">
