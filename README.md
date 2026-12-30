@@ -31,6 +31,13 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/SSsenaa/small-towns-on-mars"><img src="./assets/mars.svg" width="804" alt="Small towns on Mars: a 3D globe of 923 craters named after towns on Earth. JavaScript, Three.js, Python"></a>
+</p>
+<p align="center">
+  <sub>🔴 The dots are the real craters, and the blue ones are named after towns in Türkiye. <a href="https://sssenaa.github.io/small-towns-on-mars/">Turn the globe yourself</a>.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/SSsenaa/DevirLab"><img src="./assets/devirlab.svg" width="400" alt="DevirLab: knowledge-sharing platform for university projects. Java, Spring Boot, Thymeleaf"></a>
   <a href="https://github.com/SSsenaa/CampOS"><img src="./assets/campos.svg" width="400" alt="CampOS: one digital home for university student communities and events. Next.js, TypeScript, Firebase"></a>
   <a href="https://github.com/SSsenaa/3d-yilbasi-agaci-karti"><img src="./assets/tree.svg" width="400" alt="3D New Year Tree Card: spin the tree, tap an ornament, photos play on a retro TV. JavaScript"></a>
